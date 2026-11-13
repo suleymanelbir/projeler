@@ -12,3 +12,8 @@ push edilen her değişiklik birkaç dakika içinde yayına girer.
 
 Eski adresler (`elbirbot.web.tr/muminquran/projeler.html` vb.) kurulu uygulama
 sürümlerinde gömülü olduğu için sunucuda bu adreslere yönlendirme olarak kalır.
+
+Veilo Authenticator ve Veilo Enterprise uygulamaları bu sayfaya değil, yalnız Veilo
+ürünlerini gösteren https://auth.veilo.tr/#ecosystem adresine bağlanır (kaynak:
+`veilo-authenticator` deposunda `docs/index.html`). Veilo'ya ürün eklenince iki sayfa da
+güncellenmelidir.

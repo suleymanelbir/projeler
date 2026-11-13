@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Projelerimiz</title>
-<meta name="description" content="Mümin Kur'an, Tecvid Okulu, Git Macerası, Mucitkent, Veilo Authenticator, Veilo Gateway ve Veilo kurumsal ürünlerinin tanıtımı.">
+<meta name="description" content="Mümin Kur'an, Tecvid Okulu, Git Macerası, Mucitkent, Veilo Authenticator, Veilo Enterprise, Veilo Gateway ve Veilo kurumsal ürünlerinin tanıtımı.">
 <style>
   :root {
     --bg: #10201a;
@@ -285,7 +285,7 @@
   </article>
   <article class="proje" id="veilo-authenticator">
     <h3>Veilo Authenticator</h3>
-    <p>Hesaplarınıza girerken istenen 6 haneli doğrulama kodlarını üreten ücretsiz, güvenli bir telefon uygulaması.</p>
+    <p>Bireysel kullanım için: hesaplarınıza girerken istenen 6 haneli doğrulama kodlarını üreten ücretsiz, güvenli bir telefon uygulaması.</p>
     <details>
       <summary>Ayrıntılar</summary>
       <p>Pek çok site ve uygulama (e-posta, banka, sosyal medya, iş hesapları) şifreden sonra ikinci bir adım olarak kısa süreli bir kod ister. Veilo Authenticator bu kodları telefonunuzda üretir. Şifreniz çalınsa bile, telefonunuz olmadan hesabınıza girilemez.</p>
@@ -303,6 +303,23 @@
     <a class="dugme ikincil" href="https://auth.veilo.tr/">Siteyi aç</a>
   </article>
 
+  <article class="proje" id="veilo-enterprise">
+    <h3>Veilo Enterprise</h3>
+    <p>Kurumlar için: Veilo Gateway'e bağlanan, çalışanın girişini telefonundan onaylamasını sağlayan kurumsal doğrulama uygulaması.</p>
+    <details>
+      <summary>Ayrıntılar</summary>
+      <p>Veilo Authenticator'ın kurumsal sürümüdür; ayrı bir uygulama olarak kurulur. Bireysel sürümdeki doğrulama kodlarının yanında, kurumun kendi sunucusunda çalışan Veilo Gateway'e kaydolur ve şirket ağına ya da iç uygulamalara girişleri onaylar.</p>
+      <ul>
+        <li><b>Sayı eşleştirmeli onay:</b> giriş ekranındaki sayı telefonda seçilmeden içeri girilemez; art arda gönderilen onay istekleriyle kandırılamaz.</li>
+        <li><b>Donanıma bağlı anahtar:</b> cihaz anahtarı telefonun güvenli çipinde üretilir ve oradan çıkmaz; anahtar yalnız telefonun kilidi açıkken kullanılabilir.</li>
+        <li><b>Kurumda kalan veri:</b> kayıt, giriş onayları ve denetim kayıtları kurumun kendi Gateway sunucusunda tutulur; Veilo bu bilgileri görmez.</li>
+        <li><b>Merkezden dağıtım:</b> herkese açık mağazada yer almaz; kurumun BT birimi Managed Google Play ve cihaz yönetim sistemi (MDM) üzerinden çalışanların telefonlarına kurar.</li>
+      </ul>
+      <p>Kurumunuzda kullanmak için Veilo Gateway pilot programına başvurabilirsiniz.</p>
+    </details>
+    <a class="dugme" href="https://auth.veilo.tr/#gateway">Siteyi aç</a>
+  </article>
+
   <article class="proje" id="veilo-gateway">
     <h3>Veilo Gateway</h3>
     <p>Kurumun VPN'ine ve iç uygulamalarına girişte çalışanın telefonundan onay isteyen, kurumun kendi sunucusunda çalışan giriş güvenliği sistemi.</p>
@@ -317,7 +334,7 @@
         <li><b>Veri kurumda kalır:</b> kullanıcı listesi, cihazlar ve giriş geçmişi kurumun sunucusundan çıkmaz; bu da KVKK uyumunu kolaylaştırır.</li>
         <li><b>Kolay kurulum:</b> tek bir sunucuya tek komutla kurulur; yedekleme ve güncelleme de tek komutla yapılır.</li>
       </ul>
-      <p>Çalışanlar onayı Veilo Authenticator uygulamasıyla verir. Şu anda pilot kurumlarla birlikte kurulum yapılmaktadır.</p>
+      <p>Çalışanlar onayı Veilo Enterprise uygulamasıyla verir. Şu anda pilot kurumlarla birlikte kurulum yapılmaktadır.</p>
     </details>
     <a class="dugme" href="https://gateway.veilo.tr/">Siteyi aç</a>
   </article>
