@@ -10,7 +10,7 @@
   <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-otomatik%20yay%C4%B1n-222?logo=github">
   <img alt="Bağımlılık yok" src="https://img.shields.io/badge/ba%C4%9F%C4%B1ml%C4%B1l%C4%B1k-yok%20(tek%20HTML)-2E7D32">
   <img alt="İzleme yok" src="https://img.shields.io/badge/takip%20%2F%20analitik-yok-2E7D32">
-  <img alt="Projeler" src="https://img.shields.io/badge/proje-16-1B2A22">
+  <img alt="Projeler" src="https://img.shields.io/badge/proje-17-1B2A22">
 </p>
 
 <p align="center">
@@ -61,7 +61,7 @@ güncellenmelidir.
 
 ## 🗂️ Sayfada neler var
 
-Sayfa altı bölümde **16 proje** tanıtır. Her kartta tek cümlelik özet, açılır **Ayrıntılar** bölümü ve bağlantı düğmesi bulunur.
+Sayfa altı bölümde **17 proje** tanıtır. Her kartta tek cümlelik özet, açılır **Ayrıntılar** bölümü ve bağlantı düğmesi bulunur.
 
 <table>
 <tr><td width="50%" valign="top">
@@ -108,6 +108,13 @@ Sayfa altı bölümde **16 proje** tanıtır. Her kartta tek cümlelik özet, a�
 | Proje | Ne yapar | Bağlantı |
 |---|---|---|
 | **Arabam Nerede** | Park yerini kaydeder, yürüyerek geri buldurur, park süresi bitmeden hatırlatır | Test sürümü · [gizlilik](https://suleymanelbir.github.io/projeler/arabamnerede-gizlilik.html) |
+
+### 💻 Bilgisayar araçları
+<sub>Ücretsiz ve açık kaynak; hesap ve reklam yok.</sub>
+
+| Proje | Ne yapar | Bağlantı |
+|---|---|---|
+| **ekran** | Windows için ekran kaydedici: tek kısayolla kaydet, kırp, GIF yap, bulanıklaştır, kendi sunucuna gönder | [İndir](https://github.com/suleymanelbir/ekran/releases/latest) · [kaynak](https://github.com/suleymanelbir/ekran) |
 
 </td><td valign="top">
 

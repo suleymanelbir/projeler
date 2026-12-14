@@ -10,7 +10,7 @@
   <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-auto%20deploy-222?logo=github">
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-none%20(single%20HTML)-2E7D32">
   <img alt="No tracking" src="https://img.shields.io/badge/tracking%20%2F%20analytics-none-2E7D32">
-  <img alt="Projects" src="https://img.shields.io/badge/projects-16-1B2A22">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-17-1B2A22">
 </p>
 
 <p align="center">
@@ -52,7 +52,7 @@ Veilo Authenticator and Veilo Enterprise do **not** link here; they link to http
 
 ## 🗂️ What's on the page
 
-**16 projects** in six sections. Each card has a one-line summary, an expandable **Details** section and a link button.
+**17 projects** in six sections. Each card has a one-line summary, an expandable **Details** section and a link button.
 
 <table>
 <tr><td width="50%" valign="top">
@@ -99,6 +99,13 @@ Veilo Authenticator and Veilo Enterprise do **not** link here; they link to http
 | Project | What it does | Link |
 |---|---|---|
 | **Arabam Nerede** | Saves where you parked, walks you back, reminds you before paid parking runs out | Test build · [privacy](https://suleymanelbir.github.io/projeler/arabamnerede-gizlilik.html) |
+
+### 💻 Desktop tools
+<sub>Free and open source; no account, no ads.</sub>
+
+| Project | What it does | Link |
+|---|---|---|
+| **ekran** | Lightweight Windows screen recorder: one hotkey to record, then trim, make a GIF, blur secrets, upload to your own server | [Download](https://github.com/suleymanelbir/ekran/releases/latest) · [source](https://github.com/suleymanelbir/ekran) |
 
 </td><td valign="top">
 
