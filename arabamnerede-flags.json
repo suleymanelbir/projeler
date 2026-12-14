@@ -1,1 +1,8 @@
-{"marketplace": false}
+{
+  "marketplace": false,
+  "latestVersion": "1.14.0",
+  "updateNote": {
+    "tr": "Yedeği artık WhatsApp'tan ya da Dosyalar'dan Paylaş ile geri yükleyebilirsiniz.",
+    "en": "You can now restore a backup by sharing it from WhatsApp or Files."
+  }
+}
