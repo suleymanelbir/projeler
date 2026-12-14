@@ -76,6 +76,9 @@ gösterir.</p>
   gösterilen bölgesi gönderilir.</li>
   <li>Yürüyüş rotası routing.openstreetmap.de sunucusundan alınır; yalnızca rotanın başlangıç
   ve bitiş noktaları gönderilir.</li>
+  <li>"Yakındaki tamirciler" açıldığında, yakındaki işletmeleri bulmak için yalnızca
+  konumun OpenStreetMap Overpass sunucularına (overpass-api.de; yanıt vermezse
+  overpass.private.coffee ya da overpass.kumi.systems) gönderilir. Kaydettiğin ustalar telefonda kalır.</li>
   <li>Uygulama yeni özelliklerin açık olup olmadığını öğrenmek için günde en fazla iki kez
   suleymanelbir.github.io adresinden küçük bir ayar dosyası indirir; bu istekle hiçbir
   veri gönderilmez.</li>
@@ -145,6 +148,9 @@ parking spot locally on the phone.</p>
 <ul>
   <li>Map images are loaded from MapTiler (maptiler.com) servers (OpenStreetMap data); only the visible map area is requested.</li>
   <li>Walking routes come from routing.openstreetmap.de; only the start and end points are sent.</li>
+  <li>When you open "Nearby mechanics", only your location is sent to OpenStreetMap
+  Overpass servers (overpass-api.de; if it does not respond, overpass.private.coffee or
+  overpass.kumi.systems) to find nearby businesses. Mechanics you save stay on your phone.</li>
   <li>To check whether new features are enabled, the app downloads a small settings file from
   suleymanelbir.github.io at most twice a day; no data is sent with this request.</li>
   <li>No information identifying you is added to these requests.</li>
