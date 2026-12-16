@@ -1,8 +1,8 @@
 {
   "marketplace": false,
-  "latestVersion": "1.14.0",
+  "latestVersion": "1.14.1",
   "updateNote": {
-    "tr": "Yedeği artık WhatsApp'tan ya da Dosyalar'dan Paylaş ile geri yükleyebilirsiniz.",
-    "en": "You can now restore a backup by sharing it from WhatsApp or Files."
+    "tr": "İstatistikler'de yeni Kullanım bölümü; usta konumunu Buradayım ya da Haritadan seç ile verebilirsiniz.",
+    "en": "New Usage section in Statistics; set a mechanic's location with I am here or Pick on map."
   }
 }
